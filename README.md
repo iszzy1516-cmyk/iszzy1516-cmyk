@@ -1,6 +1,6 @@
 # Hi, I'm Israel 👋
 
-**AI & Automation Engineer** — I build production systems that answer phones, chase quotes, and turn enquiries into revenue.
+**Full-Stack & AI Automation Engineer** — I build production systems that answer phones, chase quotes, and turn enquiries into revenue.
 
 📍 Lagos, Nigeria (WAT) — **full working-hours overlap with UK & Europe** · Open to remote contracts worldwide
 
@@ -28,4 +28,4 @@ I also run a self-hosted production stack (60+ Docker services: lead pipelines, 
 - Building **Chosau**: enquiry-automation systems for small service businesses (quote forms → WhatsApp, missed-call text-back, review requests)
 - Open to: **AI/Automation Engineer · Python Backend (FastAPI)** — remote, worldwide
 
-📫 Reach me: **iszzy1516@gmail.com**
+📫 Reach me: **0810 371 40827 · israeljohnson494@gmail.com**
