@@ -28,4 +28,4 @@ I also run a self-hosted production stack (60+ Docker services: lead pipelines, 
 - Building **Chosau**: enquiry-automation systems for small service businesses (quote forms → WhatsApp, missed-call text-back, review requests)
 - Open to: **AI/Automation Engineer · Python Backend (FastAPI)** — remote, worldwide
 
-📫 Reach me: **0810 371 40827 · israeljohnson494@gmail.com**
+📫 Reach me: **0903 714 0827 · israeljohnson494@gmail.com**
