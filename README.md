@@ -8,7 +8,7 @@
 
 ### What I do
 
-- **LLM applications** — multi-tenant RAG backends, prompt-injection defence, evaluation pipelines
+- **LLM applications** — OpenAI, Claude, Qwen & DeepSeek integrations; multi-tenant RAG backends, prompt-injection defence, evaluation pipelines
 - **Workflow automation** — n8n, FastAPI integrations, lead pipelines, WhatsApp/SMS/email systems
 - **Security-minded engineering** — zero-knowledge storage, RBAC, secrets hygiene
 
